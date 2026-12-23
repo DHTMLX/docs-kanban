@@ -8,6 +8,15 @@ description: Entdecken Sie die Neuerungen in DHTMLX Kanban sowie die Release-His
 
 Wenn Sie Kanban von einer älteren Version aktualisieren, beachten Sie [Migration zu neueren Versionen](news/migration.md) für Details.
 
+## Version 1.7.3
+
+Veröffentlicht am 10. Juni 2026
+
+### Aktualisierungen
+
+-   Die GPL-Edition von DHTMLX Kanban wurde auf npm als `@dhtmlx/kanban` veröffentlicht
+-   Die TypeScript-Definitionen für `setLocale()` und `ICardShape` wurden aktualisiert
+
 ## Version 1.7.2
 
 Veröffentlicht am 9. März 2026
