@@ -8,6 +8,15 @@ description: DHTMLX JavaScript UI 라이브러리의 문서에서 DHTMLX Kanban�
 
 이전 버전에서 Kanban을 업데이트하는 경우, 자세한 내용은 [Migration to newer versions](news/migration.md) 문서를 참고하세요.
 
+## 버전 1.7.3
+
+2026년 6월 10일 출시
+
+### 업데이트
+
+-   DHTMLX Kanban의 GPL 에디션을 npm에 `@dhtmlx/kanban`으로 게시
+-   `setLocale()` 및 `ICardShape`에 대한 TypeScript 정의 업데이트
+
 ## 버전 1.7.2
 
 2026년 3월 9일 출시
